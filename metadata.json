@@ -1,0 +1,6 @@
+{
+  "name": "UsabilityLab — Usability Testing & Analysis Workbench",
+  "description": "Plan usability test scenarios, recruit participants, conduct timed testing sessions, log heuristic observations, and generate actionable UX analysis reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
